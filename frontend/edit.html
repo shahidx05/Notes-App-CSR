@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Note</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1><i class="fa-regular fa-file-lines"></i>Edit Note</h1>
+    <a href="index.html" class="btn">Back</a>
+  </header>
+
+  <main>
+    <form class="note-form">
+      <label for="title">Title</label>
+      <input type="text" id="title" name="title" value="">
+
+      <label for="content">Content:</label>
+      <textarea id="content" name="content"></textarea>
+
+      <button type="submit" id="addbtn" class="btn">Update Note</button>
+    </form>
+  </main>
+  <script type="module" src="./js/edit.js"></script>
+</body>
+</html>
