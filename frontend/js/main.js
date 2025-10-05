@@ -18,7 +18,7 @@ async function renderNotes(){
           </div>
         </div>
 
-        <p class="note-preview">${note.content}</p>
+        <p class="note-preview">$${note.content.length > 140 ? note.content.substring(0, 140) + "..." : note.content}</p>
         <a href="show.html?id=${note._id}" class="read-more">Read more..</a>
       </div>
   `).join(''); 

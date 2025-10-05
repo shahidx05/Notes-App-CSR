@@ -51,7 +51,7 @@ exports.editNote = async (req, res) => {
         const newnote = await Note.findByIdAndUpdate(id, {
             title,
             content
-        })
+        },{new: true})
         res.json(newnote)
     } catch (error) {
         res.status(500).json({ message: "Error deleting note", error: error.message });

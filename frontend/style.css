@@ -8,7 +8,7 @@ body {
   font-family: 'Poppins', sans-serif;
   background: #f1e7f8;
   color: #333;
-  padding: 0 15px;
+  padding: 0 2rem;
 }
 
 header {
@@ -23,14 +23,14 @@ header h1 {
   font-size: 1.8rem;
   color: #4f46e5;
   display: flex;
-  gap: 10px;
+  gap: 0.6rem;
   align-items: center;
 }
 
 header .btn {
   background: white;
   color: #4f46e5;
-  padding: 8px 16px;
+  padding: 0.5rem 0.8rem;
   text-decoration: none;
   border-radius: 6px;
   font-weight: bold;
@@ -43,14 +43,20 @@ header a.btn:hover {
 }
 
 .emptymsg{
-  text-align:center; 
-  margin-top:50px;
+  text-align: center;
+  margin-top: 60px;
+  color: #666;
+  font-size: 1.1rem;
   
 }
 .emptymsg a{
 text-decoration: none;
+  color: #4f46e5;
+  font-weight: 600;
 }
-
+.emptymsg a:hover {
+  text-decoration: underline;
+}
 
 .notes-container {
   display: flex;
@@ -62,23 +68,28 @@ text-decoration: none;
 .note-card {
   background: white;
   max-width: 280px;
-  flex: 1 1 220px;
+  flex: 1 1 230px;
   padding: 20px;
   border-radius: 12px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   transition: transform 0.2s, box-shadow 0.2s;
 }
 
-@media (max-width: 490px) {
-  .note-card {
-    max-width: 100%;
-    flex: 1 1 100%; /* full width on small screens */
-  }
-}
-
 .note-card:hover {
   transform: translateY(-5px);
   box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 530px) {
+.notes-container {
+  justify-content: center;
+}
+}
+@media (max-width: 450px) {
+  .note-card {
+    max-width: 100%;
+    flex: 1 1 100%;
+  }
 }
 
 .note-card>div {
@@ -111,26 +122,36 @@ text-decoration: none;
 }
 
 .note-card h3 {
-  font-size: 1.3rem;
+  font-size: 1.25rem;
+  font-weight: 600;
   color: #132f95;
 }
 
 .note-card p {
   font-size: 0.95rem;
   color: #555;
-  /* color: #132f95; */
+  font-weight: 400;
 }
 
 .note-preview {
   font-size: 0.95rem;
   color: #555;
+  line-height: 1.5;
   height: 120px;
-  /* display: -webkit-box;
-  -webkit-line-clamp: 5; /* show 5 lines max */
-  /* -webkit-box-orient: vertical;  */
   overflow: hidden;
   text-overflow: ellipsis;
 }
+/* 
+.note-preview {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+} */
 
 .read-more {
   display: inline-block;
@@ -188,6 +209,16 @@ text-decoration: none;
   background: #3730a3;
 }
 
+.btn, 
+.note-form button {
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover,
+.note-form button:hover {
+  transform: scale(1.03);
+}
+
 .note-detail {
   background: white;
   max-width: 800px;
@@ -222,4 +253,13 @@ text-decoration: none;
   color: #444;
   white-space: pre-wrap;
   word-break: break-word;
+}
+
+body {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
 }
